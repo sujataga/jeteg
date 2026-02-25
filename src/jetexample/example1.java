@@ -1,0 +1,12 @@
+package jetexample;
+
+public class example1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("***************\n");
+        System.out.println("hello how are you\n");
+        System.out.println("*****************\n");
+	}
+
+}
